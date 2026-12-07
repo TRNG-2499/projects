@@ -8,11 +8,11 @@
 - Zachary Cimorelli
 - Jonathan Qu
 
-### Group 2
+### Group 2 (Weather)
 
+- Alex Schectman*
 - Jaylen Davis
 - Richard Hurley
-- Alex Schectman
 - Diego Medina
 
 ### Group 3
@@ -21,15 +21,15 @@
 - Oluwasijibomi Doherty
 - Henry Wang
 
-### Group 4
+### Group 4 (Travel Budgets)
 
+- Bryan Fung*
 - Kevin Hernandez
 - Jumoke Omoshebi
-- Bryan Fung
 
 ## REACT SPLIT
 
-### Group 1
+### Group 1 (Weather Forecasting)
 
 - Haizhi Guan
 - Austin Butcher
@@ -63,14 +63,14 @@
 - Andrew Litcofsky
 - Gray Patrick
 
-### Group 6
+### Group 6 (Chess Analytics)
 
+- Christepher Irving*
 - Yosuf Almairi
 - Nathan Haupt
-- Christepher Irving
 
-### Group 7
+### Group 7 (Finance)
 
+- Idurus Mohamed*
 - Michael Aragon-Robbins
-- Idurus Mohamed
 - Ronny Ip
