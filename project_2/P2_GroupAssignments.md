@@ -16,7 +16,7 @@
 - Richard Hurley
 - Diego Medina
 
-### Group 3 (Movie | IMDB)
+### Group 3 (Video Game Analytics)
 
 - Oluwasijibomi Doherty*
 - Meetkumar Patel
