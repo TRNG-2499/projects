@@ -2,11 +2,12 @@
 
 ## ANGULAR SPLIT
 
-### Group 1
+### Group 1 (Fortnite)
+
+- Jonathan Qu*
 - Gabriel Payne
 - Ameen Aghazadeh
 - Zachary Cimorelli
-- Jonathan Qu
 
 ### Group 2 (Weather)
 
@@ -15,10 +16,10 @@
 - Richard Hurley
 - Diego Medina
 
-### Group 3
+### Group 3 (Movie | IMDB)
 
+- Oluwasijibomi Doherty*
 - Meetkumar Patel
-- Oluwasijibomi Doherty
 - Henry Wang
 
 ### Group 4 (Travel Budgets)
@@ -36,31 +37,31 @@
 - Samir Samara
 - Beck Chandler
 
-### Group 2
+### Group 2 (Endangered Species)
 
-- Nicholas Myrick
+- Nicholas Myrick*
 - Avity Ngonyani
 - Kong Won
 - Gabriel Que
 
-### Group 3
+### Group 3 (Planets & Space Exploration)
 
+- Tyler Pyrzenski*
 - Rushil Maradugula
 - Allison Blair
 - Dwayne Campbell
-- Tyler Pyrzenski
 
-### Group 4
+### Group 4 (Books)
 
+- Vincent Dong*
 - Kabir Maharjan
-- Vincent Dong
 - Brice Creager
 - Matthew Miller
 
-### Group 5
+### Group 5 (Recipes)
 
+- Andrew Litcofsky*
 - Santosh Subedi
-- Andrew Litcofsky
 - Gray Patrick
 
 ### Group 6 (Chess Analytics)
