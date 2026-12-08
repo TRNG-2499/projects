@@ -32,7 +32,7 @@
 
 ### Group 1 (Weather Forecasting)
 
-- Haizhi Guan
+- Haizhi Guan*
 - Austin Butcher
 - Samir Samara
 - Beck Chandler
