@@ -9,11 +9,11 @@
 * Kevin Hernandez
 * Zachary Cimorelli
 
-### Group 2
+### Group 2 (E-Commerce)
 
+* Alex Schectman*
 * Gabriel Payne
 * Siji Doherty
-* Alex Schectman
 * Henry Wang
 
 ### Group 3
@@ -25,17 +25,17 @@
 
 ## REACT SPLIT
 
-### Group 1
+### Group 1 (Task List)
 
+* Brice Creager*
 * Rushil Maradugula
 * Allison Blair
 * Nathan Haupt
 * Kong Won
-* Brice Creager
 
-### Group 2
+### Group 2 (Inventory Management)
 
-* Tyler Pyrzenski
+* Tyler Pyrzenski*
 * Avity Ngonyani
 * Michael Aragon-Robbins
 * Haizhi Guan
@@ -49,16 +49,17 @@
 * Andrew Litcofsky
 * Yosuf Almairi
 
-### Group 4
+### Group 4 (Fitness Tracker)
 
+* Austin Butcher*
 * Matthew Miller
 * Idurus Mohamed
-* Austin Butcher
 * Vincent Dong
 
 ### Group 5
 
+* Samir Samara*
 * Christepher Irving
 * Ronny Ip
 * Gray Patrick
-* Samir Samara
+
