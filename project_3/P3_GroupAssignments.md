@@ -2,7 +2,7 @@
 
 ## ANGULAR SPLIT
 
-### Group 1 (Trading Card Draft Simulator)
+### Group 1 (Trading Card Exchange)
 
 * Jaylen Davis*
 * Ameen Aghazadeh
@@ -41,7 +41,7 @@
 * Haizhi Guan
 * Gabriel Que
 
-### Group 3 (TBD)
+### Group 3 (Trading Card Draft Simulator)
 
 * Nicholas Myrick*
 * Beck Chandler
